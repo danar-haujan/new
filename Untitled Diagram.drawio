@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0" version="29.3.4">
+  <diagram name="Page-1" id="FXKXaRBR3j1wCc7Z4Pij">
+    <mxGraphModel dx="864" dy="482" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fc48EzQinXkWILDA-wAP-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" value="gerbang" vertex="1">
+          <mxGeometry height="60" width="100" x="390" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-2" edge="1" parent="1" source="fc48EzQinXkWILDA-wAP-1" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="450" y="120" as="sourcePoint" />
+            <mxPoint x="441" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-9" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="370" as="sourcePoint" />
+            <mxPoint x="440" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-18" edge="1" parent="1" source="fc48EzQinXkWILDA-wAP-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-17" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" value="gedung =&lt;div&gt;kelas =&lt;/div&gt;&lt;div&gt;jalan_kaki =&lt;/div&gt;&lt;div&gt;lantai=&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="380" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-20" edge="1" parent="1" source="fc48EzQinXkWILDA-wAP-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-21" edge="1" parent="1" source="fc48EzQinXkWILDA-wAP-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-19" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" value="gedung = 2" vertex="1">
+          <mxGeometry height="100" width="100" x="390" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-28" edge="1" parent="1" source="fc48EzQinXkWILDA-wAP-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="fc48EzQinXkWILDA-wAP-29">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-25" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="belok kiri" vertex="1">
+          <mxGeometry height="60" width="120" x="380" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-26" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="lurus" vertex="1">
+          <mxGeometry height="60" width="120" x="550" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-27" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="gedung = 2&lt;div&gt;kelas = &quot;X PPLG 2&quot;&lt;/div&gt;&lt;div&gt;lantai= 3&lt;/div&gt;&lt;div&gt;jalan_kaki = &quot;masuk gedung dan&amp;nbsp; naik tangga&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="235" x="322.5" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-31" edge="1" parent="1" source="fc48EzQinXkWILDA-wAP-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="fc48EzQinXkWILDA-wAP-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="jalan_kaki + lantai =kelas" vertex="1">
+          <mxGeometry height="70" width="290" x="295" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-32" edge="1" parent="1" source="fc48EzQinXkWILDA-wAP-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="630" y="895" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-33" edge="1" parent="1" source="fc48EzQinXkWILDA-wAP-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="fc48EzQinXkWILDA-wAP-35">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="1060" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-30" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="lantai =3" vertex="1">
+          <mxGeometry height="170" width="180" x="350" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-38" edge="1" parent="1" source="fc48EzQinXkWILDA-wAP-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="fc48EzQinXkWILDA-wAP-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-35" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="masuk_kelas" vertex="1">
+          <mxGeometry height="60" width="120" x="380" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-36" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Naik_lagi" vertex="1">
+          <mxGeometry height="60" width="120" x="620" y="865" as="geometry" />
+        </mxCell>
+        <mxCell id="fc48EzQinXkWILDA-wAP-37" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="380" y="1140" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
